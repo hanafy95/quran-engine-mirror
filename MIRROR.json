@@ -1,0 +1,10 @@
+{
+  "release": "qvp/v0.7.0",
+  "engine": "engine/wasm/v0.11.0",
+  "source": "https://cdn.quran.ws",
+  "pages": "1-604",
+  "files": 1814,
+  "bytes": 103169988,
+  "date": "2026-11-28",
+  "versionJsonSha256": "3c15632c4fa62f7f8d480fa9f3dacdc213e900727c3f0aa08187d83a3fbc2748"
+}
